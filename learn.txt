@@ -1,0 +1,23 @@
+WHAT I LEARNED FROM THIS MINI PROJECT 
+    1.	Importing Libraries – Learned how to import Python libraries like Pandas and NumPy for data analysis. 
+    2.	Reading CSV Files – Learned how to load datasets using pd.read_csv().
+	3.	Working with DataFrames – Understood how data is stored and managed in Pandas DataFrames.
+	4.	Merging Datasets – Learned to combine two datasets using pd.merge() with a common column (movieId).
+	5.	Previewing Data – Used head() to view the first few rows of the dataset.
+	6.	Creating Pivot Tables – Learned to convert data into a user–movie matrix using pivot_table().
+	7.	Grouping Data – Used groupby() to count how many ratings each movie received.
+	8.	Functions in Python – Created a function recommend_movies() to generate recommendations.
+	9.	Conditional Statements – Used if statements to check whether the movie exists in the dataset.
+	10.	Selecting Data – Extracted specific movie ratings from the DataFrame.
+	11.	Finding Similarity – Used corrwith() to calculate correlation between movies.
+	12.	Creating New DataFrames – Converted correlation results into a DataFrame.
+	13.	Handling Missing Data – Removed null values using dropna().
+	14.	Adding New Columns – Added the number of ratings column to the DataFrame.
+	15.	Filtering Data – Removed movies with very few ratings for better recommendations.
+	16.	Sorting Data – Sorted movies based on correlation to show the most similar ones first.
+	17.	Displaying Results – Showed the top recommended movies using head().
+	18.	User Input – Allowed users to enter a movie name using input().
+	19.	Infinite Loop – Used while True to keep the program running continuously.
+	20.	Exit Condition – Used break to stop the program when the user types "exit".
+	21.	Recommendation System Concept – Learned the basics of Collaborative Filtering for movie recommendations.
+	22.	Data Science Workflow – Understood steps like data loading, preprocessing, analysis, and generating insights.
